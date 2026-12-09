@@ -1,0 +1,6 @@
+{
+  "name": "ReCom Procurement Core",
+  "description": "Enterprise used mobile phone procurement, seller KYC, inspection, logistics, and payout management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
